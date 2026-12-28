@@ -60,7 +60,7 @@ Lightweight interface with quick video playback and minimal setup.
 
 <div align="center">
 
-## NetMirror Player v3.2.0
+## NetMirror Player v3.2.1
 
 Download the latest APK and install it on your Android TV,
 Google TV, or compatible Android device.
