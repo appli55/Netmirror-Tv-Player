@@ -4,7 +4,7 @@
 
 ### A simple, fast and powerful Android video player
 
-Play videos from NetMirror websites or any direct video URL with a clean interface.
+Play videos from **[Netmirror.fast](https://netmirror.fast/)** websites or any direct video URL with a clean interface.
 
 <br>
 
